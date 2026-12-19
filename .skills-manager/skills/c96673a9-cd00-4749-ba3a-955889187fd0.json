@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c96673a9-cd00-4749-ba3a-955889187fd0",
+  "path": "wifi-optimizer",
+  "path_key": "wifi-optimizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "zemul/wifi-optimizer/wifi-optimizer",
+    "subpath": null,
+    "branch": null
+  }
+}
