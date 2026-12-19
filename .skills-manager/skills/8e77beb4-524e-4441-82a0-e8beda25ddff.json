@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8e77beb4-524e-4441-82a0-e8beda25ddff",
+  "path": "last30days",
+  "path_key": "last30days",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "mvanhorn/last30days-skill/last30days",
+    "subpath": "skills\\last30days",
+    "branch": null
+  }
+}
